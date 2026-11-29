@@ -9,8 +9,8 @@ Welcome to my Java & Spring Boot learning repository! This repository documents 
 | # | Topic | Folder | Status |
 |---|---|---|---|
 | **01** | **REST API Basics & Annotations** | [`01-springbootweb`](./01-springbootweb) | ✅ Completed |
-| **02** | **Spring Data JPA & Hibernate** | `02-spring-data-jpa-hibernate` | ⏳ Upcoming |
-| **03** | **Production-Ready Features** | `03-production-ready-features` | ⏳ Upcoming |
+| **02** | **Production-Ready Features** | [`02-prod-ready-features`](./02-prod-ready-features) | ⏳ In Progress (Part 1) |
+| **03** | **Spring Data JPA & Hibernate** | `03-spring-data-jpa-hibernate` | ⏳ Upcoming |
 | **04** | **Spring Security** | `04-spring-security` | ⏳ Upcoming |
 | **05** | **Spring Boot Testing** | `05-spring-boot-testing` | ⏳ Upcoming |
 | **06** | **Advanced Spring Boot** | `06-advanced-spring-boot` | ⏳ Upcoming |
@@ -32,3 +32,13 @@ Welcome to my Java & Spring Boot learning repository! This repository documents 
   - Global Exception Handling (`@RestControllerAdvice`, `@ExceptionHandler`)
   - Unified API Response Wrapper (`ApiResponse<T>`, `ResponseBodyAdvice`)
   - H2 Database integration with Spring Data JPA
+
+### 02. Production-Ready Features (`02-prod-ready-features`)
+- **Description**: Production-grade Spring Boot features focusing on data auditing, custom exception handling, and RESTful entity management.
+- **Key Concepts Covered (Part 1)**:
+  - Spring Data JPA Auditing (`@EnableJpaAuditing`, `AuditorAware`, `@CreatedDate`, `@CreatedBy`, `@LastModifiedDate`, `@LastModifiedBy`)
+  - Auditable Mapped Superclass (`AuditableEntity`) & Entity Lifecycle Callbacks
+  - Global Exception Handling & Uniform Response Architecture (`ApiResponse<T>`, `ApiError`, `GlobalExceptionHandler`)
+  - RESTful CRUD Service Layer with DTO mapping (`ModelMapper`)
+  - Custom Logback Logging Configuration (`logback-spring.xml` with rolling file policy)
+  - Actuator & OpenAPI/Swagger documentation setup
