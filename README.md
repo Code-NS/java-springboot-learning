@@ -9,7 +9,7 @@ Welcome to my Java & Spring Boot learning repository! This repository documents 
 | # | Topic | Folder | Status |
 |---|---|---|---|
 | **01** | **REST API Basics & Annotations** | [`01-springbootweb`](./01-springbootweb) | ✅ Completed |
-| **02** | **Production-Ready Features** | [`02-prod-ready-features`](./02-prod-ready-features) | ⏳ In Progress (Part 1) |
+| **02** | **Production-Ready Features** | [`02-prod-ready-features`](./02-prod-ready-features) | ✅ Completed |
 | **03** | **Spring Data JPA & Hibernate** | `03-spring-data-jpa-hibernate` | ⏳ Upcoming |
 | **04** | **Spring Security** | `04-spring-security` | ⏳ Upcoming |
 | **05** | **Spring Boot Testing** | `05-spring-boot-testing` | ⏳ Upcoming |
@@ -34,11 +34,14 @@ Welcome to my Java & Spring Boot learning repository! This repository documents 
   - H2 Database integration with Spring Data JPA
 
 ### 02. Production-Ready Features (`02-prod-ready-features`)
-- **Description**: Production-grade Spring Boot features focusing on data auditing, custom exception handling, and RESTful entity management.
-- **Key Concepts Covered (Part 1)**:
+- **Description**: Production-grade Spring Boot features focusing on data auditing, custom exception handling, external service communication, and RESTful entity management.
+- **Key Concepts Covered**:
   - Spring Data JPA Auditing (`@EnableJpaAuditing`, `AuditorAware`, `@CreatedDate`, `@CreatedBy`, `@LastModifiedDate`, `@LastModifiedBy`)
   - Auditable Mapped Superclass (`AuditableEntity`) & Entity Lifecycle Callbacks
+  - Hibernate Envers Historical Auditing & Revisions (`AuditReader`, `@Audited`, `AuditController`)
+  - External Service Communication with Spring Boot 3 `RestClient` (`RestClientConfig`, `EmployeeClient`, parameterized response handling)
   - Global Exception Handling & Uniform Response Architecture (`ApiResponse<T>`, `ApiError`, `GlobalExceptionHandler`)
   - RESTful CRUD Service Layer with DTO mapping (`ModelMapper`)
   - Custom Logback Logging Configuration (`logback-spring.xml` with rolling file policy)
   - Actuator & OpenAPI/Swagger documentation setup
+  - Spring Boot Integration Testing (`@SpringBootTest`, `@TestMethodOrder`, Order annotations)
