@@ -1,10 +1,13 @@
 package com.nikita.securityapp;
 
 import com.nikita.securityapp.entities.User;
+import com.nikita.securityapp.entities.enums.Role;
 import com.nikita.securityapp.services.JwtService;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
+
+import java.util.Set;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
@@ -22,6 +25,7 @@ class SecurityAppApplicationTests {
                 .email("nikita@gmail.com")
                 .password("1234")
                 .name("Nikita")
+                .roles(Set.of(Role.USER, Role.ADMIN))
                 .build();
 
         String token = jwtService.generateAccessToken(user);
